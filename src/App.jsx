@@ -1,39 +1,25 @@
-import './App.css'
+import { HashRouter, Routes, Route } from 'react-router-dom'
+import Header from './components/Header'
+import Home from './pages/Home'
+import About from './pages/About'
+import Work from './pages/Work'
+import Resume from './pages/Resume'
 
 function App() {
-
-  const yourName = "Jen";
-
-  const currentYear = 2026;
-
-  const favColor = "cherry red";
-
-
   return (
-
-    <div>
-
-      <h1>Hello, React!</h1>
-
-      <h2>My name is {yourName}</h2>
-
-      <p>I’m learning React in {currentYear}.</p>
-
-      <p>My favorite color is {favColor}.</p> 
-
-      <p> I am looking forward to building  </p>
-
-      <ul> 
-          <li>Apps</li>
-          <li>Websites</li>
-          <li>Projects</li>
-        
-      </ul>
-    </div>
-
-  );
-
+    <HashRouter>
+      <Header />
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/work" element={<Work />} />
+        <Route path="/resume" element={<Resume />} />
+      </Routes>
+    </HashRouter>
+  )
 }
 
+  <p>Note: This is a simple note for demonstration purposes.</p>
 
-export default App;
+export default App
+

@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "C:/Users/Jennifer/OneDrive/Documents/Capstonetest/my-portfolio",
+  "configFile": null,
+  "mode": "development",
+  "pid": 13100,
+  "startTime": "win32:639328784621531555",
+  "urls": {
+    "local": [
+      "http://localhost:5173/"
+    ],
+    "network": []
+  }
+}
